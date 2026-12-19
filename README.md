@@ -45,9 +45,24 @@ python code/robustness.py           # yearly pair panel, robustness table, heter
 python code/merge_external.py       # Milex + World Bank -> ext_panel.csv
 python code/analysis_external.py    # external-controls Cox, country-year PPML, event study (1960+ sample)
 python code/analysis_maddison.py    # same with Maddison GDP (1950+ sample)  -> Table 1 cols 4-5, Table 3, Table 4, Fig 1 (event study)
+python code/cluster_boot.py 200     # country-cluster bootstrap intervals for the pooled models (Table 1)
+python code/robustness_extra.py     # Table 1 col 3, Table 2 rows and the 5-year-lag check -> tab_robustness_extra.csv, tab_table1_full.csv
 ```
 
-Scripts read the raw files from the paths set at the top of each script; edit those paths to `data/raw/` if you keep the structure above. Running the full chain takes about three minutes on a laptop.
+### Revision analyses
+
+The analyses added in the revised manuscript (equality tests in Table 4 and the tables of the Online Appendix) come from four further scripts, run after the chain above:
+
+```
+python code/rev_cox.py 200          # licensor tests and exposure, common sample, proportional-hazards tests, strata information, calendar time, licence definitions and timing, military expenditure
+python code/rev_collapsible.py      # discrete-time linear probability, logit and complementary log-log models
+python code/rev_coverage.py         # tier-1 coding and comment coverage by supplier, weapon category and decade
+python code/rev_country_year.py     # event-study joint tests and bin composition; exports in never-licensed categories
+```
+
+`rev_country_year.py` can use up to about 6 GB of memory and should be run on its own. The results are the following files in `output/tables/`: `tab_licensor_tests.csv`, `tab_licensor_exposure.csv`, `tab_common_sample.csv`, `tab_ph_test.csv`, `tab_strata_info.csv`, `tab_calendar_time.csv`, `tab_treatment_def.csv`, `tab_licence_timing.csv`, `tab_no_milex.csv`, `tab_collapsible.csv`, `tab_lic_coverage.csv`, `tab_es_pretest.csv`, `tab_es_bins.csv` and `tab_spillover_nonlicensed.csv`.
+
+`build_data.py` reads the trade register from `data/raw/trade-register_1.csv`. The other scripts read the raw files from the paths set at the top of each script; edit those paths to `data/raw/` if you keep the structure above. Running the main chain (the first six scripts) takes about three minutes on a laptop; the bootstrap and the revision scripts take longer.
 
 The derived panels in `data/derived/` are what the estimation scripts produce; the Cox and PPML results in the paper can be reproduced from them alone (steps 3, 5 and 6) without the raw trade register.
 

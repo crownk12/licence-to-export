@@ -8,7 +8,7 @@ import re
 import pandas as pd
 import numpy as np
 
-SRC = "/mnt/user-data/uploads/trade-register_1.csv"
+SRC = "data/raw/trade-register_1.csv"
 
 df = pd.read_csv(SRC, encoding="cp1252", skiprows=11)
 df.columns = ['recipient', 'supplier', 'order_year', 'order_unc', 'n_ordered', 'n_unc',

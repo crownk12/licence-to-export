@@ -1,4 +1,6 @@
 spec,var,HR,lo,hi,p,n_pairs,events
-"Licence counted from 5 years after first order, pooled (Table 1 col 2 covariates)",lic_lag5,2.21,1.67,2.91,0.000,1227,387
-"Licence counted from 5 years after first order, country strata",lic_lag5,1.42,0.97,2.07,0.07,1227,387
-"Ever-licensee countries only, country strata",lic,1.27,0.89,1.81,0.18,554,255
+Table 1 col 3: country strata + cohort + internal controls,lic,1.314230780750641,0.9276838817808829,1.861843866206572,0.1241514915955164,1227,387
+"Ever-licensee countries only (n=61), pooled",lic,1.8364481408121482,1.388694293202079,2.428570341508297,2.0185107727835967e-05,554,255
+"Ever-licensee countries only (n=61), country strata",lic,1.2715142062884999,0.8917324832841745,1.8130419235588768,0.18452398977442516,554,255
+"Licence counted from 5 years after first order, pooled (Table 1 col 2 covariates)",lic_lag5,2.2056903627849858,1.6701081016448305,2.9130269901038903,2.4900375214456475e-08,1227,387
+"Licence counted from 5 years after first order, country strata",lic_lag5,1.4197853435353773,0.9731491322474262,2.071409566036944,0.06895213323349757,1227,387

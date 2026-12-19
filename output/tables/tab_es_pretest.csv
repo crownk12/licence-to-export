@@ -1,0 +1,9 @@
+sample,test,chi2,df,p,n,countries,licensee_countries,never_licensed_countries
+"Maddison GDP, 1950-2025 (Table A2, Figure 1)","pre-licence bins jointly zero (<=-10, -9 to -7, -6 to -4)",23.000007937958838,3,4.0382865167609694e-05,5692,106,68,38
+"Maddison GDP, 1950-2025 (Table A2, Figure 1)",post-licence bins jointly zero (0-2 ... >=24),10.489112095932377,9,0.31235737395477525,5692,106,68,38
+"Maddison GDP, 1950-2025 (Table A2, Figure 1)",post-licence bins 0-2 to 6-8 jointly zero (first decade),0.09160505090127703,3,0.9928254585927362,5692,106,68,38
+"Maddison GDP, 1950-2025 (Table A2, Figure 1)",post-licence bins 9-11 ... >=24 jointly zero,5.338764091430731,6,0.5011543128157718,5692,106,68,38
+"World Bank GDP, 1960-2025 (robustness)","pre-licence bins jointly zero (<=-10, -9 to -7, -6 to -4)",18.656663279416527,3,0.00032192673086406387,5427,108,67,41
+"World Bank GDP, 1960-2025 (robustness)",post-licence bins jointly zero (0-2 ... >=24),19.179806941494522,9,0.02370670808638975,5427,108,67,41
+"World Bank GDP, 1960-2025 (robustness)",post-licence bins 0-2 to 6-8 jointly zero (first decade),7.010623976971302,3,0.07155992001625311,5427,108,67,41
+"World Bank GDP, 1960-2025 (robustness)",post-licence bins 9-11 ... >=24 jointly zero,8.632215734175283,6,0.19534278756595314,5427,108,67,41

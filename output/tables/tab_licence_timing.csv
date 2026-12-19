@@ -1,0 +1,12 @@
+measure,value
+tier-1 orders (state recipients),1141.0
+orders with a recorded delivery year,1029.0
+median years from order to first delivery,2.0
+25th percentile,1.0
+75th percentile,4.0
+share delivered in the order year (%),6.4855390008764235
+share delivered within 3 years (%),67.93002915451895
+licensed analysis pairs,232.0
+  with a delivered licensed order,229.0
+  median years from first licensed order to first delivery,2.0
+  first delivery within 3 years of first licensed order (%),75.9825327510917

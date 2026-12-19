@@ -1,0 +1,11 @@
+model,definition,countries,pairs,events,licensed_pairs,events_in_licensed_pairs
+Table 1 col 3,all countries in the estimation sample,180,1227,387,,
+Table 1 col 3,countries with at least one event,117,939,387,,
+Table 1 col 3,countries with within-country variation in the licence (licence switches on while at risk in some pair),61,554,255,149.0,
+Table 1 col 3,... and at least one event (strata that can inform the licence coefficient),57,524,255,141.0,
+Table 1 col 3,events whose risk set contains licensed and unlicensed pair-years (exact),49,379,168,,82.0
+Table 1 col 5,all countries in the estimation sample,147,1016,284,,
+Table 1 col 5,countries with at least one event,92,723,284,,
+Table 1 col 5,countries with within-country variation in the licence (licence switches on while at risk in some pair),53,447,183,126.0,
+Table 1 col 5,... and at least one event (strata that can inform the licence coefficient),49,421,183,117.0,
+Table 1 col 5,events whose risk set contains licensed and unlicensed pair-years (exact),40,286,122,,61.0
